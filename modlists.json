@@ -21,20 +21,20 @@
       "image": "https://raw.githubusercontent.com/fordinator/rrr/main/RRR_gallery.webp",
       "readme": "https://github.com/fordinator/rrr/blob/main/README.md",
       "website": "https://vexation.me",
-      "download": "https://github.com/fordinator/rrr/releases/download/rrr133/RRR.wabbajack",
+      "download": "https://github.com/fordinator/rrr/releases/download/134/RRR.wabbajack,
       "machineURL": "RRR",
       "discordURL": ""
     },
     "download_metadata": {
       "$type": "DownloadMetadata, Wabbajack.Lib",
-      "Hash": "3iJDKzlZ9n0=",
-      "Size": 83287826,
-      "NumberOfArchives": 412,
-      "SizeOfArchives": 29429614937,
-      "NumberOfInstalledFiles": 85925,
-      "SizeOfInstalledFiles": 63465568355,
-      "TotalSize": 92895183292
+      "Hash": "nJO7FhnCI8k=",
+      "Size": 86063272,
+      "NumberOfArchives": 413,
+      "SizeOfArchives": 30330553954,
+      "NumberOfInstalledFiles": 87248,
+      "SizeOfInstalledFiles": 64038058850,
+      "TotalSize": 94368612804
     },
-    "version": "0.1.3.3"
+    "version": "0.1.3.4"
   }
 ]
